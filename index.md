@@ -127,11 +127,11 @@ Permintaan itu **tidak pernah melewati server kami**, dan kami tidak menerima, m
 
 Anda memiliki kendali penuh atas data Anda:
 *   **Ubah Profil**: Anda dapat memperbarui profil kesehatan Anda kapan saja di dalam Aplikasi.
-*   **Penghapusan Akun**: Anda memiliki hak untuk meminta penghapusan akun Anda secara permanen beserta semua data yang tersimpan di server kami. Anda dapat melakukan ini melalui menu pengaturan di dalam Aplikasi, melalui halaman permintaan penghapusan akun di **https://ekodigital.github.io/delete-account/**, atau menghubungi kami melalui email dukungan di bawah ini. Permintaan diproses dalam maksimal 30 hari.
+*   **Penghapusan Akun**: Anda memiliki hak untuk meminta penghapusan akun Anda secara permanen beserta semua data yang tersimpan di server kami. Anda dapat melakukan ini melalui menu pengaturan di dalam Aplikasi, melalui halaman permintaan penghapusan akun di **https://ekodigital.github.io/delete-account-nutriscan/**, atau menghubungi kami melalui email dukungan di bawah ini. Permintaan diproses dalam maksimal 30 hari.
 
 *You have full control over your data:*
 *   *Update Profile: You can update your health profile at any time within the App.*
-*   *Account Deletion: You have the right to request permanent deletion of your account and all associated data stored on our servers. You can do this via the settings menu in the App, through the account deletion request page at **https://ekodigital.github.io/delete-account/**, or by contacting our support email below. Requests are processed within 30 days.*
+*   *Account Deletion: You have the right to request permanent deletion of your account and all associated data stored on our servers. You can do this via the settings menu in the App, through the account deletion request page at **https://ekodigital.github.io/delete-account-nutriscan/**, or by contacting our support email below. Requests are processed within 30 days.*
 
 ---
 
@@ -142,4 +142,4 @@ Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini atau ingin mengajuk
 *If you have any questions about this Privacy Policy or wish to request account deletion, please contact us at:*
 
 *   **Email:** nutrisiaiscanner@gmail.com
-*   **Halaman Penghapusan Akun / *Account Deletion Page*:** https://ekodigital.github.io/delete-account/
+*   **Halaman Penghapusan Akun / *Account Deletion Page*:** https://ekodigital.github.io/delete-account-nutriscan/
